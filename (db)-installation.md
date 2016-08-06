@@ -1,4 +1,5 @@
 * Each observation platform (phone) has a row
+* A phone might be listed multiple times (for each installation)
 
 Column | Data Type | Key | Note
 -------|-----------|-----|-----

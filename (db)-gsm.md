@@ -12,7 +12,7 @@ cid | int || cell identity
 lac | int || location area code
 mcc | int || mobile country code
 mnc | int || mobile network code
-psc | ibt || psc
+psc | int || psc
 asu_level | int || signal level
 dbm | int || signal strength in dBm
 level | int || signal strength

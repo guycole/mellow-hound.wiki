@@ -1,11 +1,8 @@
-* Each observation platform (phone) has a row
-* A phone might be listed multiple times (for each installation)
+* row growth over time
 
 Column | Data Type | Key | Note
 -------|-----------|-----|-----
 id | bigint | PK | primary row key, autoincrement
-uuid | varchar(48) | UQ | unique installation identifier
-phone_line | varchar(16) || associated line1 telephone number
-platform | varchar(32) || android, iOS, etc
-device | varchar(48) || galaxy note 4, etc
-note | varchar(128) || free form note
+time_stamp | timestamp || time stamp
+population | bigint || row count
+table | varchar(64) || table name

@@ -1,12 +1,13 @@
-* Geographic location of observation
+* WiFi observation, one row for each observation of 802.11 access point
 
 Column | Data Type | Key | Note
 -------|-----------|-----|-----
 id | bigint | PK | primary row key, autoincrement
 observation_id | bigint | FK | join w/observation
 frequency | int || fix time stamp
-provider | varchar(32) || location provider, i.e. GPS
-accuracy | double || estimated accuracy in meters
-altitude | double || altitude in meters
-latitude | double || latitude in degrees
-longitude | double || longitude in degrees
+level | int || signal strength
+ssid | varchar(128) || network name
+bssid | varchar(128) || access point address
+capability | varchar(128) || AP auth, key management, encryption 
+passpoint_name | varchar(64) || passpoint operator name
+passpoint_venue | varchar(64) || passpoint venue name

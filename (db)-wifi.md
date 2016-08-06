@@ -4,7 +4,7 @@ Column | Data Type | Key | Note
 -------|-----------|-----|-----
 id | bigint | PK | primary row key, autoincrement
 observation_id | bigint | FK | join w/observation
-frequency | int || fix time stamp
+frequency | int || center frequency
 level | int || signal strength
 ssid | varchar(128) || network name
 bssid | varchar(128) || access point address

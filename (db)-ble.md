@@ -7,4 +7,4 @@ observation_id | bigint | FK | join w/observation
 address | varchar(48) || hardware address
 name | varchar(48) || friendly name
 rssi | int || signal strength
-raw_scan | varchar(128) || raw payload as hex bytes
+raw_scan | varchar(128) || raw advertising payload as hex bytes

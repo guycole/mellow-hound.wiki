@@ -1,4 +1,4 @@
-* One row for each observation of a CDMA tower
+* One row for each observation of a CDMA station
 
 Column | Data Type | Key | Note
 -------|-----------|-----|-----
